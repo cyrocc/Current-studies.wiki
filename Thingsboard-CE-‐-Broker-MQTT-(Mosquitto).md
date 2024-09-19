@@ -49,22 +49,34 @@ Acesse via ssh o servidor do ThingsBoard e edite o arquivo tb_gateway.json que s
 Neste arquivo garanta que o host e a porta estejam configurados corretamente.
 
 {
+
   "thingsboard": {
+
     "host": "yourthingsboardserver.com",
+
     "port": 1883,
 
 Logo após grpc, adicione a parte de connectors caso não exista.
 
-  "grpc": {
-   .....
-  },
-  "connectors": [
-    {
-      "type": "mqtt",
-      "name": "MQTT Broker Connector",
-      "configuration": "mqttBrokerConnector.json"
-    }
-  ]
+ _ "grpc": {_
+
+   _....._
+
+  _},_
+
+  _"connectors": [_
+
+    _{_
+
+      _"type": "mqtt",_
+
+      _"name": "MQTT Broker Connector",_
+
+      _"configuration": "mqttBrokerConnector.json"_
+
+    _}_
+
+  _]_
 
 Após isso, reinicie o serviço thingsboard-gateway
 
