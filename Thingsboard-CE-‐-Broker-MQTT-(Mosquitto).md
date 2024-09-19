@@ -20,4 +20,15 @@ allow_anonymous true
 ~$sudo systemctl restart mosquitto
 - Observações: A porta padrão é a 1883, mas como instalei no mesmo servidor do Thingsboard CE, mudei para 2883. É possível se configurar usuário e senha para se comunicar com o Broker Mosquitto, é fácil achar como fazer com uma rápida pesquisa.
 
-Instalando e configurando Thingsboard IOT Gateway
+- Habilitando o Thingsboard CE de fazer subscribe em diversos tópicos:
+
+A) Instale o Thingsboard IOT Gateway:
+
+Acesse: https://thingsboard.io/docs/iot-gateway/install/deb-installation/
+
+Siga passo a passo o que é descrito na página.
+
+B) Configure o Thingsboard IOT Gateway:
+
+Após a instalação, uma nova opção de widget chamada “Gateway Connectors” aparece como opção para ser usada em dashboards.
+
