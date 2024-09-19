@@ -97,9 +97,13 @@ Redimensione o widget do tamanho da tela e salve o dashboard. Clique no "+" a di
 
 ![![Configuração de Conectores 2](https://github.com/cyrocc/Current-studies/blob/main/Fig5.png)
 
-Na janela que se abriu, em Type escolha MQTT e dê um nome, neste exemplo usei o nome MQTT Broker Connector.
+Na janela que se abriu, em "Type" escolha MQTT, em seguida dê um nome, neste exemplo usei o nome "MQTT Broker Connector" e clique em Adicionar.
 
 ![![Configuração de Conectores 2](https://github.com/cyrocc/Current-studies/blob/main/Fig6.png)]
+
+Neste ponto, algo semelhante com a abaixo deve ser visível.
+
+![IOT Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig7.png)
 
 
 
