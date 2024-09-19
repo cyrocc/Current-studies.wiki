@@ -48,7 +48,7 @@ Acesse via ssh o servidor do ThingsBoard e edite o arquivo tb_gateway.json que s
 
 Neste arquivo garanta que o host e a porta estejam configurados corretamente.
 
-{
+_{_
 
   "thingsboard": {
 
@@ -64,7 +64,8 @@ Logo após grpc, adicione a parte de connectors caso não exista.
 
   _},_
 
-  _"connectors": [_
+  _"connectors": 
+_[_
     _{_
 
 
