@@ -1,5 +1,5 @@
 Sistema Operacional:
-Servidor virtual Linux Ubuntu HD 40GB Memória 12GBe rodando em uma DMZ.
+Linux Ubuntu - Servidor virtual HD 40GB Memória 12GB rodando em uma DMZ.
 
 Objetivo:
 Fazer o Thingsboard Community Edition (https://thingsboard.io/) receber e enviar mensagens através de diversos tópicos usando um broker MQTT (Mosquito).
