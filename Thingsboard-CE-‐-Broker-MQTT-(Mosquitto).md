@@ -65,7 +65,6 @@ Logo após grpc, adicione a parte de connectors caso não exista.
   _},_
 
   _"connectors": [_
-
     _{_
 
 
@@ -76,7 +75,6 @@ Logo após grpc, adicione a parte de connectors caso não exista.
       _"configuration": "mqttBrokerConnector.json"_
 
     _}_
-
   _]_
 
 Após isso, reinicie o serviço thingsboard-gateway
