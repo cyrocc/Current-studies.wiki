@@ -25,10 +25,13 @@ Para trabalhar com dispositivos bilateralmente, a única possível, ainda sem in
 ~$sudo nano /etc/mosquitto/mosquitto.conf
 
 - Adicione as linhas abaixo no arquivo mosquitto.conf:
+
 port 2883
+
 allow_anonymous true
 
 - Salve e reinicie o Mosquitto
+
 ~$sudo systemctl restart mosquitto
 
 - Observações: A porta padrão é a 1883, mas como instalei no mesmo servidor do Thingsboard CE, mudei para 2883. É possível se configurar usuário e senha para se comunicar com o Broker Mosquitto, é fácil achar como fazer com uma rápida pesquisa.
