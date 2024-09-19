@@ -5,18 +5,18 @@ Linux Ubuntu
 Thingsboard Community Edition 3.7
 Servidor virtual HD 40GB Memória 12GB rodando em uma DMZ.
 
-Objetivo:
+# Objetivo:
 Fazer o Thingsboard Community Edition (https://thingsboard.io/) receber e enviar mensagens via diversos tópicos usando um broker MQTT (Mosquito).
 
-Introdução:
+# Introdução:
 O Thingsboard Community Edition, puro, sem nenhum add-on, trabalha usando um único tópico para receber telemetria e atributos de dispositivos. Em um ambiente simples, aonde a comunicação é apenas cliente-servidor, esse tipo de solução já possibilita
 a obtenção de dados, criação de alarmes e Dashboards. 
 
 Para trabalhar com dispositivos bilateralmente, a única possível, ainda sem instalar add-on, é o RPC (Remote Procedure Call), o problema é que muitos dispositivos não trabalham com esse tipo de comando. A solução encontrada foi através da instalação do Broker Mosquitto (https://github.com/eclipse/mosquitto) e do Thingsboard IOT Gateway (https://thingsboard.io/docs/iot-gateway/what-is-iot-gateway).
 
-Instalações
+## Instalações
 
-A) Instalando e configurando o Broker Mosquitto:
+### A) Instalando e configurando o Broker Mosquitto:
 
 ~$sudo apt update 
 ~$sudo apt install -y mosquitto mosquitto-clients
