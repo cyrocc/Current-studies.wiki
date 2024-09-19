@@ -11,6 +11,7 @@ Fazer o Thingsboard Community Edition (https://thingsboard.io/) receber e enviar
 Introdução:
 O Thingsboard Community Edition, puro, sem nenhum add-on, trabalha usando um único tópico para receber telemetria e atributos de dispositivos. Em um ambiente simples, aonde a comunicação é apenas cliente-servidor, esse tipo de solução já possibilita
 a obtenção de dados, criação de alarmes e Dashboards. 
+
 Para trabalhar com dispositivos bilateralmente, a única possível, ainda sem instalar add-on, é o RPC (Remote Procedure Call), o problema é que muitos dispositivos não trabalham com esse tipo de comando. A solução encontrada foi através da instalação do Broker Mosquitto (https://github.com/eclipse/mosquitto) e do Thingsboard IOT Gateway (https://thingsboard.io/docs/iot-gateway/what-is-iot-gateway).
 
 Instalações
@@ -68,26 +69,41 @@ Confira se tudo está correto com o serviço
 
 ~$sudo systemctl status thingsboard-gateway
 
-C) Crie um novo dispositivo, nomeie-o como preferir e marque a opção é gateway.
+D) Crie um novo dispositivo, nomeie-o como preferir e marque a opção é gateway.
 
 ![IOT-Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig3.png)
 
 - Habilitando o Thingsboard CE de fazer subscribe em diversos tópicos:
 
+Neste ponto, de volta ao painel do Thingsboard, desde o momento em que o Thingsboard IOT Gateway foi instalado, uma nova opção de widget chamada “Gateway widgets” está disponível como opção para ser usada em dashboards.
 
+E) Crie uma Dashboard com o Widget Gateway Connectors:
 
-Após a instalação, uma nova opção de widget chamada “Gateway widgets” aparece como opção para ser usada em dashboards.
-
-D) Crie uma Dashboard com o Widget Gateway Connectors:
-
-Adicione uma nova Dashboard e procure Gateway Widgets.
+Adicione uma nova Dashboard e procure Gateway widgets.
 
 ![Gateway Widgets](https://github.com/cyrocc/Current-studies/blob/main/Fig1.png)
 
-Dentro de Gateway Connectors é a opção Gateway Connectors que será necessária.
+Dentro de Gateway widgets, é a opção Gateway Connectors que será necessária, Adicione-a em seu Dashboard.
 
 ![Gateway Connectors](https://github.com/cyrocc/Current-studies/blob/main/Fig2.png)
 
-C) Configurando o Gateway Connectors
+F) Configurando o Gateway Connectors
+
+Conforme figura abaixo, configure o tipo como dispositivo e selecione o dispositivo definido como gateway na etapa D, no meu exemplo usei o dispositivo IOT-GATEWAY.
+
+![Gateway Connector](https://github.com/cyrocc/Current-studies/blob/main/Fig4.png)
+
+Redimensione o widget do tamanho da tela e salve o dashboard. Clique no "+" a direita de Configuração de conectores.
+
+![![Configuração de Conectores 2](https://github.com/cyrocc/Current-studies/blob/main/Fig5.png)
+
+Na janela que se abriu, em Type escolha MQTT e dê um nome, neste exemplo usei o nome MQTT Broker Connector.
+
+![![Configuração de Conectores 2](https://github.com/cyrocc/Current-studies/blob/main/Fig6.png)]
+
+
+
+
+
 
 
