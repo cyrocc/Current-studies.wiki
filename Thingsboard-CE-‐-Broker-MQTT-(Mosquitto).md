@@ -19,7 +19,9 @@ Para trabalhar com dispositivos bilateralmente, a única possível, ainda sem in
 ### A) Instalando e configurando o Broker Mosquitto:
 
 ~$sudo apt update 
+
 ~$sudo apt install -y mosquitto mosquitto-clients
+
 ~$sudo nano /etc/mosquitto/mosquitto.conf
 
 - Adicione as linhas abaixo no arquivo mosquitto.conf:
