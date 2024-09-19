@@ -73,7 +73,7 @@ D) Crie um novo dispositivo, nomeie-o como preferir e marque a opção é gatewa
 
 ![IOT-Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig3.png)
 
-- Habilitando o Thingsboard CE de fazer subscribe em diversos tópicos:
+- Habilitando o Thingsboard CE fazer subscribe em diversos tópicos:
 
 Neste ponto, de volta ao painel do Thingsboard, desde o momento em que o Thingsboard IOT Gateway foi instalado, uma nova opção de widget chamada “Gateway widgets” está disponível como opção para ser usada em dashboards.
 
