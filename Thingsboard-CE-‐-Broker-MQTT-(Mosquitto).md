@@ -26,9 +26,9 @@ Para trabalhar com dispositivos bilateralmente, a única possível, ainda sem in
 
 - Adicione as linhas abaixo no arquivo mosquitto.conf:
 
-port 2883
+_port 2883_
 
-allow_anonymous true
+_allow_anonymous true_
 
 - Salve e reinicie o Mosquitto
 
