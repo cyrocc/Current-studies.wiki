@@ -1,6 +1,6 @@
 Em elaboração, ainda não terminado.
 
-Cenário:
+# Cenário:
 Linux Ubuntu
 Thingsboard Community Edition 3.7
 Servidor virtual HD 40GB Memória 12GB rodando em uma DMZ.
