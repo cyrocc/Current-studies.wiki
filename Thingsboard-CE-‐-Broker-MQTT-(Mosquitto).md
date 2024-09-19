@@ -1,3 +1,5 @@
+Em elaboração, ainda não terminado.
+
 Cenário:
 Linux Ubuntu
 Thingsboard Community Edition 3.7
