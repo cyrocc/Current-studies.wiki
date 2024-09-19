@@ -32,3 +32,9 @@ B) Configure o Thingsboard IOT Gateway:
 
 Após a instalação, uma nova opção de widget chamada “Gateway Connectors” aparece como opção para ser usada em dashboards.
 
+![Gateway Connectors](https://github.com/cyrocc/Current-studies/blob/main/Fig1.png)
+
+Dentro de Gateway Connectors é a opção xxxxxxxxxxxxx que é necessŕia:
+
+![Gateway Connectors](https://github.com/cyrocc/Current-studies/blob/main/Fig2.png)
+
