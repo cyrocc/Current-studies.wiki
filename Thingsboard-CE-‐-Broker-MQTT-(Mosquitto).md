@@ -113,12 +113,14 @@ Neste ponto, algo semelhante com a abaixo deve ser visível.
 
 ![IOT Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig7.png)
 
-Na parte direita, em "MQTT Configuration" selecione a aba Connection to broker* e preencha os dados de Host e Port. Também selecion Anonymous como Security. 
+Na parte direita, em "MQTT Configuration" selecione a aba Connection to broker* e preencha os dados de Host e Port. Também selecione Anonymous como Security e clique em Salvar.
 
 ![Connection to broker](https://github.com/cyrocc/Current-studies/blob/main/Fig9.png)
  
+Na aba Data mapping* é o local aonde são configurados todos os tópicos que o Thingsboard CE irá se inscrever (subscribe). Quando inscrito, tudo o que é publicado por qualquer dispositivo em um tópico, pode ser filtrado e informações de telemetria e atributos podem ser recolhidas e armazenadas.
 
 
 
+Clique no "+" a direita de Data mapping para adicionar um novo tópico  
 
 
