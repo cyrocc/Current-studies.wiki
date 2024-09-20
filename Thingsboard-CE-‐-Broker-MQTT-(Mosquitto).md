@@ -27,7 +27,7 @@ Para trabalhar com dispositivos e ter condição de enviar comandos do Thingsboa
 
 Para se resolver essa limitação, a estratégia escolhida foi a de utilizar um Broker MQTT Mosquitto (https://github.com/eclipse/mosquitto) em conjunto com o Thingsboard IOT Gateway (https://thingsboard.io/docs/iot-gateway/what-is-iot-gateway).
 
-## Instalações
+## Parte 1 - Instalações
 
 ### A) Instalando e configurando o Broker Mosquitto:
 
@@ -75,7 +75,7 @@ Confira se tudo está correto com o serviço.
 
 
 
-## Configurando o Thingsboard CE para trabalhar com tópicos usando o Broker MQTT.
+## Parte 2 - Configurando o Thingsboard CE para trabalhar com tópicos usando o Broker MQTT.
 
 ### A) Crie um novo dispositivo do tipo gateway.
 
@@ -97,7 +97,7 @@ Dentro de Gateway widgets, é a opção Gateway Connectors que será necessária
 
 ### C) Configurando o Gateway Connectors
 
-Conforme figura abaixo, configure o tipo como dispositivo e selecione o dispositivo definido como gateway na etapa D, no meu exemplo usei o dispositivo IOT-GATEWAY.
+Conforme figura abaixo, configure o tipo como dispositivo e selecione o dispositivo definido como gateway na etapa A da parte 2, no meu exemplo usei o dispositivo IOT-GATEWAY.
 
 ![Gateway Connector](https://github.com/cyrocc/Current-studies/blob/main/Fig4.png)
 
