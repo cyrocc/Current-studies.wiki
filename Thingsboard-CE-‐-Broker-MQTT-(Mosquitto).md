@@ -1,13 +1,21 @@
 Em elaboração, ainda não terminado.
 
 # Cenário:
+
 Linux Ubuntu
 
 Thingsboard Community Edition 3.7
 
 Servidor virtual HD 40GB Memória 12GB rodando em uma DMZ.
 
+# Pré-requisitos:
+
+Conhecer o básico no uso da interface gráfica do Thingsboard Community Edition;
+
+Trabalhar com comandos básicos de shell em Linux.
+
 # Objetivo:
+
 Fazer o Thingsboard Community Edition (https://thingsboard.io/) receber e enviar mensagens via diversos tópicos usando um broker MQTT (Mosquito).
 
 # Introdução:
@@ -17,7 +25,7 @@ a obtenção de dados, criação de alarmes e Dashboards.
 
 Para trabalhar com dispositivos e ter condição de enviar comandos do Thingsboard para o Cliente, sem instalar nenhum add-on, é com o uso do RPC (Remote Procedure Call), o problema é que muitos dispositivos não trabalham / respondem a esse tipo de comando. 
 
-Para se resolver essa limitação a estratégia escolhida foi a de utilizar um Broker MQTT Mosquitto (https://github.com/eclipse/mosquitto) em conjunto com o Thingsboard IOT Gateway (https://thingsboard.io/docs/iot-gateway/what-is-iot-gateway).
+Para se resolver essa limitação, a estratégia escolhida foi a de utilizar um Broker MQTT Mosquitto (https://github.com/eclipse/mosquitto) em conjunto com o Thingsboard IOT Gateway (https://thingsboard.io/docs/iot-gateway/what-is-iot-gateway).
 
 ## Instalações
 
@@ -65,15 +73,19 @@ Confira se tudo está correto com o serviço.
 
 ~$sudo systemctl status thingsboard-gateway
 
-### D) Crie um novo dispositivo, nomeie-o como preferir e marque a opção "é gateway".
+
+
+## Configurando o Thingsboard CE para trabalhar com tópicos usando o Broker MQTT.
+
+### A) Crie um novo dispositivo do tipo gateway.
+
+Crie um novo dispositivo, defina um nome e marque a opção "é gateway". Neste exemplo usei o nome IOT_GATEWAY.
 
 ![IOT-Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig3.png)
 
-- Habilitando o Thingsboard CE fazer subscribe em diversos tópicos:
+### B) Crie uma Dashboard com o Widget Gateway Connectors:
 
-Neste ponto, de volta ao painel do Thingsboard, desde o momento em que o Thingsboard IOT Gateway foi instalado, uma nova opção de widget chamada “Gateway widgets” está disponível como opção para ser usada em dashboards.
-
-### E) Crie uma Dashboard com o Widget Gateway Connectors:
+Neste ponto, de volta ao painel do Thingsboard, desde o momento em que o Thingsboard IOT Gateway foi instalado, uma nova opção de widget chamada “Gateway widgets” está disponível como opção para ser usada em um dashboard.
 
 Adicione uma nova Dashboard e procure Gateway widgets.
 
@@ -83,7 +95,7 @@ Dentro de Gateway widgets, é a opção Gateway Connectors que será necessária
 
 ![Gateway Connectors](https://github.com/cyrocc/Current-studies/blob/main/Fig2.png)
 
-### F) Configurando o Gateway Connectors
+### C) Configurando o Gateway Connectors
 
 Conforme figura abaixo, configure o tipo como dispositivo e selecione o dispositivo definido como gateway na etapa D, no meu exemplo usei o dispositivo IOT-GATEWAY.
 
