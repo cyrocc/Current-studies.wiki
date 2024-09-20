@@ -129,4 +129,7 @@ Neste exemplo, configurei a inserção do tópico /devices/extractvaluefromtopic
 
 Nesta mesma janela aonde foi configurado o tópico, mais para baixo, é preciso configurar o "Name" (que será o nome do dispositivo), para exemplificar, deixe o Source como "Extract from message" e o Name coloque $(PARAM1}, no "Profile name" o "Source" será Constant e o valor será default.
 
+![inserTopic](https://github.com/cyrocc/Current-studies/blob/main/Fig12.png)
+
+
 
