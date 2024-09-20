@@ -119,8 +119,10 @@ Na parte direita, em "MQTT Configuration" selecione a aba Connection to broker* 
  
 Na aba Data mapping* é o local aonde são configurados todos os tópicos que o Thingsboard CE irá se inscrever (subscribe). Quando inscrito, tudo o que é publicado por qualquer dispositivo em um tópico, pode ser filtrado e informações de telemetria e atributos podem ser recolhidas e armazenadas.
 
+![Data Mapping](https://github.com/cyrocc/Current-studies/blob/main/Fig10.png)
 
+Clique no "+" a direita de Data mapping para adicionar um novo tópico.
 
-Clique no "+" a direita de Data mapping para adicionar um novo tópico  
+  
 
 
