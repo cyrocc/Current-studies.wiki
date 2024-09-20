@@ -113,7 +113,10 @@ Neste ponto, algo semelhante com a abaixo deve ser visível.
 
 ![IOT Gateway](https://github.com/cyrocc/Current-studies/blob/main/Fig7.png)
 
+Na parte direita, em "MQTT Configuration" selecione a aba Connection to broker* e preencha os dados de Host e Port.
 
+![Connection to broker](https://github.com/cyrocc/Current-studies/blob/main/Fig9.png)
+ 
 
 
 
