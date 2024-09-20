@@ -121,8 +121,12 @@ Na aba Data mapping* é o local aonde são configurados todos os tópicos que o 
 
 ![Data Mapping](https://github.com/cyrocc/Current-studies/blob/main/Fig10.png)
 
-Clique no "+" a direita de Data mapping para adicionar um novo tópico.
+Clique no "+" à direita de Data mapping para adicionar um novo tópico.
 
-  
+Neste exemplo, configurei a inserção do tópico /devices/extractvaluefromtopic
+
+![inserTopic](https://github.com/cyrocc/Current-studies/blob/main/Fig11A.png)
+
+Nesta mesma janela aonde foi configurado o tópico, mais para baixo, é preciso configurar o "Name" (que será o nome do dispositivo), para exemplificar, deixe o Source como "Extract from message" e o Name coloque $(PARAM1}, no "Profile name" o "Source" será Constant e o valor será default.
 
 
